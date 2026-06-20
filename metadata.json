@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwape AI",
+  "description": "An AI-powered skill swap platform with a daily feed, marketplace, matching profiles, and intelligent chat features.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
